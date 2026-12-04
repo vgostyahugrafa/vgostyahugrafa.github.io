@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://vgostyahugrafa.github.io/sitemap.xml
